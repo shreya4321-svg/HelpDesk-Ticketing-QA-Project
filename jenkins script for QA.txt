@@ -1,0 +1,24 @@
+npm install newman
+
+
+echo "🧪 Running Postman Collection Tests"
+npx newman run "HelpDesk API Testing Collection.postman_collection - Copy.json" \
+  -e "Helpdesk Env.postman_environment.json" \
+
+
+
+full script
+
+#!/bin/bash
+echo "📦 Installing Newman (locally)"
+npm install newman
+
+echo "📂 Current Directory"
+pwd
+ls -l
+
+echo "🧪 Running Postman Collection Tests"
+npx newman run "HelpDesk API Testing Collection.postman_collection - Copy.json" \
+  -e "Helpdesk Env.postman_environment.json" \
+  --reporters cli,html \
+  --reporter-html-export test-report.html
