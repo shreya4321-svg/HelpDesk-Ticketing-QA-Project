@@ -55,7 +55,6 @@ All APIs were tested using valid, invalid, and edge-case data. Test cases were p
 
 ## 🙋‍♂️ Author
 
-**Shasank Sinha**  
+**Shreya Sinha**  
 Manual QA Tester | API Testing | 
-📧 [coolshasank.sinha@gmail.com](mailto:coolshasank.sinha@gmail.com)
 
